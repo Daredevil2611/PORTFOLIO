@@ -1,27 +1,106 @@
-# Dheeran's Portfolio
+# Adaptive Clarity System
 
-This is a simple Java console application portfolio for placement purposes.
+A modern full-stack application with React frontend and Python Flask backend.
 
-## How to Run
+## Project Structure
 
-1. Open the `Portfolio` folder in VS Code.
-2. Compile the code:
-   ```powershell
-   javac Portfolio.java
+```
+portfolio/
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── components/
+│   │   ├── App.js
+│   │   ├── App.css
+│   │   ├── index.js
+│   │   └── index.css
+│   └── package.json
+├── backend/
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   └── api_routes.py
+│   ├── main.py
+│   └── requirements.txt
+└── README.md
+```
+
+## Setup Instructions
+
+### Frontend Setup
+
+1. Navigate to the frontend directory:
+   ```bash
+   cd frontend
    ```
-3. Run the application:
-   ```powershell
-   java Portfolio
+
+2. Install dependencies:
+   ```bash
+   npm install
    ```
 
-## Sections
-- Name
-- Skills
-- Projects
-- Contact
+3. Start the development server:
+   ```bash
+   npm start
+   ```
 
-Feel free to edit `Portfolio.java` to add more details!
+The frontend will be available at `http://localhost:3000`
 
-## For GitHub
-- Initialize a git repository in this folder.
-- Add, commit, and push to your GitHub account.
+### Backend Setup
+
+1. Navigate to the backend directory:
+   ```bash
+   cd backend
+   ```
+
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   ```
+
+3. Activate the virtual environment:
+   - **Windows:**
+     ```bash
+     venv\Scripts\activate
+     ```
+   - **macOS/Linux:**
+     ```bash
+     source venv/bin/activate
+     ```
+
+4. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Run the backend server:
+   ```bash
+   python main.py
+   ```
+
+The backend API will be available at `http://localhost:5000`
+
+## API Endpoints
+
+- `GET /health` - Health check endpoint
+- `GET /api/data` - Get sample data
+- `GET /api/status` - Get API status
+- `GET /api/info` - Get API information
+
+## Features
+
+- React-based modern UI
+- Flask REST API backend
+- CORS enabled for frontend-backend communication
+- Error handling and state management
+- Modular route structure
+
+## Development
+
+Both frontend and backend support hot-reload during development:
+- Frontend: Changes to React files will auto-refresh
+- Backend: Flask debug mode will auto-reload on Python file changes
+
+## License
+
+MIT License
